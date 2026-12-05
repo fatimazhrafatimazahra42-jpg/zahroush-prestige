@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Zahroush Prestige</title>
+<title>Zahroush Prestige 👑</title>
 
 <style>
 * {
@@ -31,6 +31,16 @@ header {
   font-weight: bold;
 }
 
+nav {
+  margin-top: 15px;
+}
+
+nav a {
+  color: #49313d;
+  text-decoration: none;
+  margin: 0 8px;
+}
+
 .hero {
   text-align: center;
   padding: 65px 20px;
@@ -50,10 +60,10 @@ header {
   display: inline-block;
   background: #cf6b91;
   color: white;
-  padding: 13px 28px;
+  padding: 13px 25px;
   border-radius: 30px;
   text-decoration: none;
-  margin-top: 15px;
+  margin: 8px;
 }
 
 section {
@@ -65,22 +75,38 @@ h2 {
   color: #bd557e;
 }
 
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  max-width: 900px;
+  margin: auto;
+}
+
 .card {
   background: white;
-  max-width: 450px;
-  margin: 20px auto;
-  padding: 30px 20px;
+  padding: 25px;
   border-radius: 18px;
   box-shadow: 0 3px 15px #f3dce5;
 }
 
+.product-image {
+  background: #fceaf1;
+  border-radius: 12px;
+  padding: 35px 10px;
+  font-size: 40px;
+}
+
 .card p {
   color: #806d76;
-  line-height: 1.8;
 }
 
 .contact {
   background: #fce9f0;
+}
+
+.whatsapp {
+  background: #218c59;
 }
 
 footer {
@@ -96,16 +122,21 @@ footer {
 
 <header>
   <div class="logo">Zahroush Prestige 👑</div>
+
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#products">المنتجات</a>
+    <a href="#contact">التواصل</a>
+  </nav>
 </header>
 
-<div class="hero">
+<div class="hero" id="home">
   <h1>مرحبا بيكم في زهروش 💗</h1>
 
   <p>
     أناقتك تبدأ من هنا!
     <br>
-    أجمل الاختيارات بلمسة أنيقة
-    وأسعار مناسبة.
+    أجمل الاختيارات بلمسة أنيقة وأسعار مناسبة.
   </p>
 
   <a href="#products" class="button">
@@ -115,20 +146,44 @@ footer {
 
 <section id="products">
   <h2>🛍️ منتجات زهروش</h2>
+  <p>اختاري القطعة لي تعجبك وتواصلي معانا للطلب.</p>
 
-  <div class="card">
-    <h3>قريباً مجموعتنا الجديدة</h3>
-    <p>
-      نشاركو معاكم أجمل الملابس
-      والاختيارات لي تعجبكم.
-    </p>
+  <div class="products">
+
+    <div class="card">
+      <div class="product-image">👗</div>
+      <h3>منتجاتنا الجديدة</h3>
+      <p>قريباً نعرضو أجمل اختيارات الملابس.</p>
+      <a class="button whatsapp"
+         href="https://wa.me/213796007213?text=سلام%20زهروش،%20حابة%20نستفسر%20على%20المنتجات"
+         target="_blank">
+        استفسري عبر واتساب
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="product-image">🛍️</div>
+      <h3>تسوقي مع زهروش</h3>
+      <p>راسلينا باش تعرفي المنتجات المتوفرة.</p>
+      <a class="button whatsapp"
+         href="https://wa.me/213796007213?text=سلام،%20حابة%20نعرف%20المنتجات%20المتوفرة"
+         target="_blank">
+        تواصلي معنا
+      </a>
+    </div>
+
   </div>
 </section>
 
-<section class="contact">
+<section class="contact" id="contact">
   <h2>🚚 التوصيل</h2>
   <p>التوصيل داخل الأغواط حالياً.</p>
-  <p>للطلب والاستفسار تواصلوا معنا عبر صفحاتنا.</p>
+
+  <a class="button whatsapp"
+     href="https://wa.me/213796007213"
+     target="_blank">
+    راسلينا على واتساب
+  </a>
 </section>
 
 <footer>
