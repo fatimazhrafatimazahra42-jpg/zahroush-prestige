@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff7fa">
+  <title>Zahroush Prestige | زهروش بريستيج</title>
+  <style>
+    :root {
+      --pink: #d96f91;
+      --dark: #382630;
+      --soft: #fff1f5;
+      --muted: #806d76;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Tahoma, sans-serif;
+      color: var(--dark);
+      background: #fffafb;
+      line-height: 1.7;
+    }
+    header {
+      padding: 18px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: var(--white);
+      border-bottom: 1px solid #f4dce5;
+      position: sticky;
+      top: 0;
+      z-index: 5;
+    }
+    .brand { font-weight: 800; font-size: 1.2rem; color: var(--pink); }
+    nav a {
+      color: var(--dark);
+      text-decoration: none;
+      margin-inline-start: 16px;
+      font-size: .95rem;
+    }
+    .hero {
+      padding: 76px 7% 68px;
+      text-align: center;
+      background: linear-gradient(135deg, #fff1f5, #fffafd 65%, #fbe4ec);
+    }
+    .crown { font-size: 2rem; }
+    h1 { margin: 8px 0; font-size: clamp(2rem, 6vw, 3.5rem); }
+    .hero p { max-width: 600px; margin: 12px auto 24px; color: var(--muted); }
+    .button {
+      display: inline-block;
+      padding: 11px 24px;
+      border-radius: 30px;
+      background: var(--pink);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border: 0;
+      cursor: pointer;
+    }
+    main { max-width: 1050px; margin: auto; padding: 42px 6%; }
+    h2 { text-align: center; margin: 0 0 8px; }
+    .intro { text-align: center; color: var(--muted); margin: 0 0 28px; }
+    .empty {
+      background: white;
+      border: 1px dashed #e7a9bd;
+      border-radius: 18px;
+      padding: 34px 18px;
+      text-align: center;
+    }
+    .empty .symbol { font-size: 2rem; }
+    .empty p { color: var(--muted); margin: 8px auto 0; max-width: 520px; }
+    .info {
+      margin-top: 28px;
+      background: var(--soft);
+      border-radius: 18px;
+      padding: 22px;
+      text-align: center;
+    }
+    footer {
+      padding: 22px 6%;
+      text-align: center;
+      color: var(--muted);
+      background: white;
+      border-top: 1px solid #f4dce5;
+      font-size: .9rem;
+    }
+    @media (max-width: 520px) {
+      header { flex-direction: column; }
+      nav a { margin: 0 7px; }
+      .hero { padding-top: 54px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Zahroush Prestige 👑</div>
+    <nav>
+      <a href="#home">الرئيسية</a>
+      <a href="#products">المنتجات</a>
+      <a href="#contact">التواصل</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="crown">👑💗</div>
+    <h1>زهروش بريستيج</h1>
+    <p>أناقة تليق بيكِ، واختيارات نشاركوها معاكم بكل حب.</p>
+    <a class="button" href="#products">اكتشفي المنتجات</a>
+  </section>
+
+  <main>
+    <section id="products">
+      <h2>منتجاتنا</h2>
+      <p class="intro">اختاري القطعة اللي تعجبك، وتواصلي معانا للاستفسار والطلب.</p>
+      <div class="empty">
+        <div class="symbol">🛍️</div>
+        <strong>قريبًا نعرضو هنا المنتجات</strong>
+        <p>ما زدنا حتى منتج ولا سعر تجريبي. كي تجهزي صور المنتجات والأسعار الحقيقية، نضيفوهم للموقع.</p>
+      </div>
+    </section>
+
+    <section class="info" id="contact">
+      <h2>التوصيل والتواصل</h2>
+      <p>التوصيل داخل الأغواط حاليًا.</p>
+      <p>للطلب أو الاستفسار، ابعثيلنا رسالة عبر صفحات زهروش على مواقع التواصل.</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> Zahroush Prestige — جميع الحقوق محفوظة
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
